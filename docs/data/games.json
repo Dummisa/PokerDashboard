@@ -214,5 +214,6 @@
 {"date": "2026-11-06", "results": {"Nicolas": 46.6, "Leonard": 70.2, "Tobias": -50, "Colin": -31, "Diyar": -38.1}},
 {"date": "2026-11-13", "results": {"Nicolas": 56.9, "Leonard": -69.8, "Colin": 40.6, "Steven": 9.9, "Sigi": 2.2, "Diyar": -40}},
 {"date": "2026-11-21", "results": {"Leonard": 8, "Nicolas": -41.2, "Colin": 10, "Tobias": 26.6, "Steven": -1.8}},
-{"date": "2026-11-27", "results": {"Leonard": 25.5, "Sebastian": -2.6, "Steven": -30, "Tobias": 24.4, "Colin": 22.5, "Nicolas": -39.6}}
+{"date": "2026-11-27", "results": {"Leonard": 25.5, "Sebastian": -2.6, "Steven": -30, "Tobias": 24.4, "Colin": 22.5, "Nicolas": -39.6}},
+{"date": "2026-12-04", "results": {"Leonard": 1.6, "Nicolas": -50, "Steven": -6.8, "Colin": -30, "Tobias": 2, "Diyar": 83.2}}
 ]}
